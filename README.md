@@ -3,14 +3,14 @@
 # THOMAS RAMIREZ
 ### Full Stack Developer · Product Engineer · Buenos Aires, Argentina
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Live-black?style=for-the-badge)](https://tu-usuario.github.io/portfolio)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Live-black?style=for-the-badge)](https://ramirezthomasalan.github.io/thomas-ramirez-portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-thomas--alan--ramirez-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thomas-alan-ramirez/)
 [![GitHub](https://img.shields.io/badge/GitHub-RamirezThomasAlan-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RamirezThomasAlan)
 [![Email](https://img.shields.io/badge/Email-ramiresthomasalan@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ramiresthomasalan@gmail.com)
 
 ---
 
-*Portafolio profesional de Thomas Ramirez — Diseñado, arquitectado y desarrollado de principio a fin.*
+*Portafolio profesional de Thomas Ramirez - Diseñado, arquitectado y desarrollado de principio a fin.*
 
 </div>
 
@@ -20,7 +20,9 @@
 
 Este repositorio contiene el código fuente de mi portafolio profesional personal. Un sitio web de una sola página (`SPA`) diseñado con un enfoque **design-first**, performance-first y orientado a resultados de negocio.
 
-El portafolio nació como prototipo de alta fidelidad en **Google Stitch** y fue transformado en código de producción limpio, escalable y sin dependencias de framework pesado — únicamente HTML5, CSS3 y JavaScript vanilla moderno.
+El portafolio nació como prototipo de alta fidelidad en **Google Stitch** y fue transformado en código de producción limpio, escalable y sin dependencias de framework pesado: únicamente HTML5, CSS3 y JavaScript vanilla moderno. 
+
+Este proyecto fue desarrollado utilizando herramientas avanzadas de Inteligencia Artificial como **Google Antigravity**, **Stitch**, **Claude Code** y **ChatGPT**, demostrando la capacidad de integrar IA en flujos de trabajo de ingeniería de software para acelerar tiempos de entrega manteniendo altos estándares de calidad.
 
 ---
 
@@ -37,7 +39,7 @@ El portafolio nació como prototipo de alta fidelidad en **Google Stitch** y fue
 | 📬 **Formulario funcional** | Envío de mensajes reales vía fetch asíncrono + fallback `mailto:` |
 | 📱 **Responsive completo** | Mobile-first, adaptado a todos los breakpoints |
 | 🔠 **Tipografía premium** | Inter + JetBrains Mono vía Google Fonts |
-| 🏎️ **Performance** | Sin bundler, sin framework — carga casi instantánea |
+| 🏎️ **Performance** | Sin bundler, sin framework: carga casi instantánea |
 
 ---
 
@@ -48,9 +50,9 @@ thomas-ramirez-portfolio/
 ├── index.html              # Estructura principal, lógica de UI y scripts
 ├── translations.js         # Diccionario de contenidos ES / EN
 ├── logo.png                # Logo personal TR
-├── project-luxen.png       # Captura — Lûxen Frame
-├── project-realestate.png  # Captura — Real Estate System (Epirco Group)
-├── project-eternal.png     # Captura — The Eternal White (Subterranea Films)
+├── project-luxen.png       # Captura - Lûxen Frame
+├── project-realestate.png  # Captura - Real Estate System (Epirco Group)
+├── project-eternal.png     # Captura - The Eternal White (Subterranea Films)
 ├── favicon.ico             # Favicon
 └── README.md               # Este archivo
 ```
@@ -60,19 +62,19 @@ thomas-ramirez-portfolio/
 ## 🚀 Stack utilizado
 
 ```
-Frontend   →  HTML5 · CSS3 · JavaScript ES6+ · Tailwind CSS (CDN)
-Tipografía →  Inter · JetBrains Mono
-Íconos     →  Google Material Symbols
-Formulario →  Web3Forms API / mailto fallback
-Deploy     →  GitHub Pages
+Frontend   ->  HTML5 · CSS3 · JavaScript ES6+ · Tailwind CSS (CDN)
+Tipografía ->  Inter · JetBrains Mono
+Íconos     ->  Google Material Symbols
+Formulario ->  Web3Forms API / mailto fallback
+Deploy     ->  GitHub Pages
 ```
 
 ---
 
 ## 🧑‍💼 Trayectoria Profesional
 
-### Lûxen Frame — FullStack Developer (Freelance)
-`Diciembre 2025 — Actualidad · Buenos Aires, Argentina (Remoto)`
+### Lûxen Frame - FullStack Developer (Freelance)
+`Diciembre 2025 - Actualidad · Buenos Aires, Argentina (Remoto)`
 
 Arquitecté e implementé desde la infraestructura una plataforma de invitaciones digitales en producción con proyección regional. Diseñé una arquitectura escalable con React.js, WordPress, Elementor Pro y Astra, integrando un funnel de conversión mobile-first vía WhatsApp.
 
@@ -82,8 +84,8 @@ Arquitecté e implementé desde la infraestructura una plataforma de invitacione
 
 ---
 
-### Subterranea Films S.R.L — FullStack Developer
-`Abril 2025 — Marzo 2026 · Buenos Aires, Argentina (Remoto)`
+### Subterranea Films S.R.L - FullStack Developer
+`Abril 2025 - Marzo 2026 · Buenos Aires, Argentina (Remoto)`
 
 Desarrollo e implementación del ecosistema web completo para el lanzamiento cinematográfico de *"The Eternal White"* con React.js, WordPress y Elementor Pro. Implementé formularios segmentados para prensa e influencers e internacionalización Español/Inglés con Weglot.
 
@@ -93,8 +95,8 @@ Desarrollo e implementación del ecosistema web completo para el lanzamiento cin
 
 ---
 
-### Epirco Group — FullStack Developer (Remote US)
-`Febrero 2024 — Marzo 2025 · Estados Unidos (Remoto)`
+### Epirco Group - FullStack Developer (Remote US)
+`Febrero 2024 - Marzo 2025 · Estados Unidos (Remoto)`
 
 Desarrollo de interfaces responsive mobile-first para el sector inmobiliario de EE.UU., optimización de funnels de conversión y auditorías de performance + SEO técnico con Yoast SEO.
 
